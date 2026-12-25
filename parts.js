@@ -28,6 +28,10 @@
   const cut = document.getElementById('cut');
   list.innerHTML = parts.map(p => `<li>${draw(p)}<b>${p.score}%</b>${p.name}</li>`).join('');
 
+  // 26 of 100 brackets are marked: the share of exact duplicates.
+  document.getElementById('copies').innerHTML = Array.from({ length: 100 }, (_, i) =>
+    `<svg viewBox="0 0 10 10"${i < 26 ? ' class="copy"' : ''}><path d="M0 0H3.4V6.6H10V10H0Z"/></svg>`).join('');
+
   const update = () => {
     const min = Number(cut.value);
     let found = 0;
