@@ -1,0 +1,81 @@
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3.woff2) format("woff2");font-weight:200 900;font-display:swap}
+/* Blue is layout dye, the coating machinists scribe lines into. */
+:root{color-scheme:light;--paper:#fff;--ink:#14181f;--soft:#4d5663;--line:#d5d9e0;--dye:#1e2c8a;--scribe:#fff;--dye-soft:#c9d0f5;--edge:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.name,.ask{font-family:Archivo,system-ui,sans-serif;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,4.4vw,56px);font-weight:640;font-stretch:108%;line-height:1.04;letter-spacing:-.022em}
+h2{font-size:clamp(28px,3.4vw,44px);font-weight:620;font-stretch:108%;line-height:1.1;letter-spacing:-.016em}
+h3{font-size:21px;font-weight:640;line-height:1.25}
+p{margin:0;max-width:62ch}
+a{color:var(--dye);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+img{display:block;max-width:100%;height:auto}
+.wrap,header,.hero,.projects,.background{max-width:1240px;margin-inline:auto;padding-inline:var(--edge)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;background:#fff;padding:8px;z-index:2}
+.button{display:inline-block;background:var(--dye);color:#fff;padding:13px 22px;border-radius:6px;font-weight:600;text-decoration:none}
+.button:hover{background:#14206c}
+
+header{display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;justify-content:space-between;padding-block:20px}
+.name{font-weight:680;font-size:19px;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 26px}
+nav a{color:var(--ink);text-decoration:none;padding-block:10px;font-size:17px}
+nav a:hover{text-decoration:underline}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center;padding-block:clamp(24px,4vw,56px) clamp(48px,6vw,88px)}
+.hero img{width:100%;aspect-ratio:7/8;object-fit:cover;border-radius:6px}
+.lead{font-size:clamp(19px,1.7vw,22px);color:var(--soft);margin-top:26px;max-width:46ch}
+.actions{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:34px}
+
+.work{background:var(--dye);color:#fff;padding-block:clamp(56px,7vw,104px)}
+.work a{color:#fff}
+.demo{margin-top:40px}
+.ask{font-size:clamp(21px,2.3vw,30px);font-weight:480;line-height:1.3;max-width:none}
+.ask output{font-weight:720;font-variant-numeric:tabular-nums;border-bottom:3px solid}
+label{display:block;margin-top:24px;font-size:16px;color:var(--dye-soft)}
+input[type=range]{width:min(100%,460px);height:44px;margin:0;accent-color:#fff;cursor:pointer;display:block}
+#parts{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+#parts li{transition:opacity .25s;font-size:16px;line-height:1.3}
+#parts li.out{opacity:.28}
+#parts svg{display:block;width:100%;height:auto;margin-bottom:10px}
+#parts path{stroke:var(--scribe);stroke-width:1.6;stroke-linejoin:round;fill:var(--dye)}
+#parts li:not(.out) .face{fill:#4356d6}
+#parts b{display:block;font-size:19px;font-variant-numeric:tabular-nums}
+.note{margin-top:26px;color:var(--dye-soft);font-size:16px}
+.note span{color:#fff;font-weight:600}
+.case{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:64px;padding-top:36px;border-top:1px solid #5d6ac0}
+.case p{margin-top:10px}
+.links{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:36px;max-width:none}
+
+.projects{padding-block:clamp(56px,7vw,104px)}
+article p{margin-top:12px}
+.feature{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;margin-top:40px}
+.feature img{border-radius:6px}
+.feature h3{font-size:28px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,88px);margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}
+ol{margin:16px 0 0;padding-left:1.3em}
+
+.background{padding-bottom:clamp(56px,7vw,104px)}
+.roles{list-style:none;padding:0;margin:36px 0 0}
+.roles li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:6px 32px;padding-block:26px;border-top:1px solid var(--line)}
+.roles div p,.also p{margin-top:8px}
+.years{font-weight:600;color:var(--dye);font-variant-numeric:tabular-nums}
+.also{border-top:1px solid var(--line);padding-top:26px}
+
+footer{background:var(--ink);color:#fff;padding-block:clamp(56px,6vw,88px) 32px}
+footer h2{max-width:18ch;margin-bottom:28px}
+footer .button{background:#fff;color:var(--ink)}
+footer .button:hover{background:var(--dye-soft)}
+.small{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:72px;font-size:16px;color:#c3c8d1;max-width:none}
+.small a{color:inherit}
+
+@media(max-width:800px){
+  .hero,.feature,.case,.pair,.roles li{grid-template-columns:minmax(0,1fr)}
+  .hero img{max-width:340px}
+  .case{gap:28px}
+  #parts{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

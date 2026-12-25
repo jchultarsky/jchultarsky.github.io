@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julian Chultarsky, enterprise AI integration</title>
+<meta name="claude:search" content="Draft of a personal website for Julian Chultarsky, a solutions architect. White page with a deep blue band where a slider filters line drawings of machine parts by similarity. Also covers open-source projects, background and contact.">
+<meta name="robots" content="noindex">
+<meta name="description" content="Julian Chultarsky is a principal solutions architect in Cincinnati, Ohio, who connects AI models to the systems businesses already run on.">
+<meta property="og:title" content="Julian Chultarsky">
+<meta property="og:description" content="Principal solutions architect, enterprise AI integration">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="name" href="#main">Julian Chultarsky</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div>
+      <h1>I connect AI models to the systems businesses already run on.</h1>
+      <p class="lead">I’m a principal solutions architect in Cincinnati, Ohio, specializing in enterprise AI integration. I work at Physna, and before that I spent 16 years building engineering platforms at GE Aviation.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/julianchultarsky/">Message me on LinkedIn</a>
+        <a href="#work">See my work</a>
+      </p>
+    </div>
+    <img src="img/portrait.webp" width="880" height="1001" alt="Portrait of Julian Chultarsky">
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <h2>Letting AI agents search millions of parts by shape</h2>
+      <div class="demo">
+        <p class="ask">“Find all parts at least <output id="pct" for="cut">85%</output> similar to bracket-v2.stl.”</p>
+        <label for="cut">Similarity</label>
+        <input id="cut" type="range" min="60" max="100" value="85">
+        <ul id="parts"></ul>
+        <p class="note"><span id="count" aria-live="polite"></span> Move the slider to change the request. The parts and scores are illustrative.</p>
+      </div>
+      <div class="case">
+        <div>
+          <h3>The problem</h3>
+          <p>Manufacturers hold large libraries of 3D models. Physna can search them by geometry, but an AI assistant needs a safe way to use that search.</p>
+        </div>
+        <div>
+          <h3>What I built</h3>
+          <p>pcli2-mcp, an open-source server in Rust. It gives assistants 90 tools for finding similar parts, spotting duplicates and managing part data through the Model Context Protocol.</p>
+        </div>
+        <div>
+          <h3>What makes it safe to use</h3>
+          <p>A read-only mode refuses any tool that changes data. Access can require a token, and secrets stay out of process lists and logs.</p>
+        </div>
+      </div>
+      <p class="links"><a href="https://github.com/jchultarsky101/pcli2-mcp">pcli2-mcp on GitHub</a> <a href="https://github.com/jchultarsky101/pcli2">PCLI2, the command-line tool beneath it</a></p>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Open-source projects</h2>
+    <article class="feature">
+      <img src="img/mirador.webp" width="1581" height="895" loading="lazy" alt="Mirador in a terminal, showing a clock, calendar, weather, tasks, notes, news and system graphs in one grid">
+      <div>
+        <h3>Mirador</h3>
+        <p>A personal dashboard for the terminal, made to be glanced at all day. Your tasks and notes stay in plain files you own, with no account and no telemetry.</p>
+        <p>More than 300 people have starred it on GitHub. I set the product direction and review the work, and AI writes most of the code.</p>
+        <p><a href="https://github.com/jchultarsky/mirador">Mirador on GitHub</a></p>
+      </div>
+    </article>
+    <div class="pair">
+      <article>
+        <h3>Ember Trove</h3>
+        <p>A self-hosted knowledge base where notes, projects and references link to each other. It covers search, file storage, sign-in and daily planning, written in Rust from the server to the browser.</p>
+        <p><a href="https://github.com/jchultarsky/ember-trove">Ember Trove on GitHub</a></p>
+      </article>
+      <article>
+        <h3>clap-layers</h3>
+        <p>A Rust library that settles which setting wins when a program is configured in several places.</p>
+        <ol aria-label="Order of precedence, strongest first">
+          <li>Command-line flag</li>
+          <li>Environment variable</li>
+          <li>Config file</li>
+          <li>Built-in default</li>
+        </ol>
+        <p><a href="https://github.com/jchultarsky/clap-layers">clap-layers on GitHub</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="background" id="background">
+    <h2>Background</h2>
+    <ol class="roles">
+      <li>
+        <p class="years">2021 to now</p>
+        <div>
+          <h3>Principal Solutions Architect, Physna</h3>
+          <p>I lead solution architecture for manufacturers, aerospace companies and government agencies, connecting their engineering systems to 3D search and AI agents.</p>
+        </div>
+      </li>
+      <li>
+        <p class="years">2011 to 2021</p>
+        <div>
+          <h3>Principal Technologist, GE Aviation</h3>
+          <p>I set technology roadmaps for Engineering and ran its Kubernetes platform. I also led teams that took new platforms from pilot to production for about 400 aircraft engine engineers.</p>
+        </div>
+      </li>
+      <li>
+        <p class="years">2005 to 2011</p>
+        <div>
+          <h3>Senior Solutions Architect, GE Aviation</h3>
+          <p>I delivered architecture and software design on more than 80 projects.</p>
+        </div>
+      </li>
+      <li>
+        <p class="years">2000 to 2005</p>
+        <div>
+          <h3>Founder, DataBrokers</h3>
+          <p>I started and ran an RFID software company. Texas Instruments shipped our software in its evaluation kits.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="also">
+      <h3>Standards and patent</h3>
+      <p>I represented GE on the international LOTAR committees, which set standards for keeping engineering data readable for decades. I’m also a co-inventor on <a href="https://patents.google.com/patent/US7685274">U.S. patent 7,685,274</a>, for filtering data in RFID systems.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Have a system that AI should be able to use?</h2>
+    <p><a class="button" href="https://www.linkedin.com/in/julianchultarsky/">Message me on LinkedIn</a></p>
+    <p class="small">© 2026 Julian Chultarsky <a href="https://github.com/jchultarsky">Personal GitHub</a> <a href="https://github.com/jchultarsky101">Work GitHub</a></p>
+  </div>
+</footer>
+<script src="parts.js"></script>
+</body>
+</html>
